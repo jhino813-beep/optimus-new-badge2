@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NEW Text Only Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      padding: 40px;
+      background: #ffffff;
+    }
+
+    /* Text-only NEW */
+    .new-text {
+      margin-left: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #c62828;   /* Red text */
+      vertical-align: middle;
+    }
+
+    /* Soft corporate pulse */
+    @keyframes textPulse {
+      0% {
+        opacity: 1;
+        text-shadow: 0 0 0 rgba(198,40,40,0);
+      }
+      50% {
+        opacity: 0.55;
+        text-shadow: 0 0 8px rgba(198,40,40,0.5);
+      }
+      100% {
+        opacity: 1;
+        text-shadow: 0 0 0 rgba(198,40,40,0);
+      }
+    }
+
+    .pulse {
+      animation: textPulse 2.6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Example file list (Text-only NEW!)</h1>
+
+  <p>
+    FY2026 Financial Report 
+    <span class="new-text pulse">NEW!</span>
+  </p>
+
+  <p>
+    Sustainability Committee Minutes 
+    <span class="new-text pulse">NEW!</span>
+  </p>
+
+</body>
+</html>
